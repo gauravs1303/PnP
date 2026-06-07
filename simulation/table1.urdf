@@ -1,0 +1,23 @@
+<?xml version="1.0" ?>
+<robot name="table">
+  <link name="base">
+    <visual>
+  <origin xyz="0 0 0.1875"/>
+  <geometry>
+    <box size="0.6 0.4 0.375"/>
+  </geometry>
+</visual>
+
+<collision>
+  <origin xyz="0 0 0.375"/>
+  <geometry>
+    <box size="0.6 0.4 0.05"/> <!-- thin top slab -->
+  </geometry>
+</collision>
+
+    <inertial>
+      <mass value="0"/>
+      <inertia ixx="0" iyy="0" izz="0" ixy="0" ixz="0" iyz="0"/>
+    </inertial>
+  </link>
+</robot>
